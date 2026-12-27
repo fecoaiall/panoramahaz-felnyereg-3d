@@ -1,3 +1,3 @@
-# Panorámaház félnyeregtetővel, 3D bejárás
+# Panorámaház
 
-https://fecoaiall.github.io/panoramahaz-felnyereg-3d/
+Ez a változat már nem érvényes. A végleges terv: https://fecoaiall.github.io/panoramahaz-3d/
